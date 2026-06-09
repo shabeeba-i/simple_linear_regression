@@ -1,4 +1,4 @@
-#pandas athuku import pandrona, it is a lib contains it handle the  database relate things
+#pandas athuku import pandrona, it is a lib contains n no.of function. It handle the  database relate things
 import pandas as pd
 dataset = pd.read_csv("salary.csv")
 print(dataset)
